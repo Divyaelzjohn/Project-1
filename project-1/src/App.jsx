@@ -1,4 +1,5 @@
 import './App.css'
+import { Divya } from './components/divya'
 import { Jerin } from './components/jerin'
 
 function App() {
@@ -6,6 +7,7 @@ function App() {
   return (
     <main>
       <Jerin/>
+      <Divya/>
     </main>
   )
 }

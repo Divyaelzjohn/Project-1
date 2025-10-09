@@ -1,4 +1,5 @@
 import "./App.css";
+import { Athulya } from "./components/Athulya";
 import { Divya } from "./components/divya";
 import { Jerin } from "./components/jerin";
 import { Pratyush } from "./components/pratyush";
@@ -13,8 +14,9 @@ function App() {
       <Pratyush />
       <Roshan />
       <Nandana/>
-    </main>
-  )
+      <Athulya/>
+    </main> 
+  );
 }
 
 export default App;

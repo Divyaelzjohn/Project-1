@@ -5,6 +5,7 @@ import { Jerin } from "./components/jerin";
 import { Pratyush } from "./components/pratyush";
 import { Roshan } from "./components/roshan";
 import Nandana from './components/nandana'
+import { Akshara } from "./components/akshara";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <Roshan />
       <Nandana/>
       <Athulya/>
+      <Akshara/>
     </main> 
   );
 }

@@ -1,0 +1,5 @@
+import React from "react";
+
+export const Pratyush = () => {
+  return <h1>Pratyush</h1>;
+};

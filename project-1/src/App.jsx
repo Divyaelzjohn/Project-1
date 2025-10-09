@@ -1,15 +1,16 @@
-import './App.css'
-import { Divya } from './components/divya'
-import { Jerin } from './components/jerin'
+import "./App.css";
+import { Divya } from "./components/divya";
+import { Jerin } from "./components/jerin";
+import { Pratyush } from "./components/pratyush";
 
 function App() {
-
   return (
     <main>
-      <Jerin/>
-      <Divya/>
+      <Jerin />
+      <Divya />
+      <Pratyush />
     </main>
-  )
+  );
 }
 
-export default App
+export default App;

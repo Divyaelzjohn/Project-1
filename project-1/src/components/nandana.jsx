@@ -1,6 +1,6 @@
 function Nandana(){
     return(
-        <h1>Nandana</h1>
+        <h1>Nandana Rayaroth</h1>
     )
 }
 

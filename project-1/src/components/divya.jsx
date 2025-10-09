@@ -1,3 +1,3 @@
 export const Divya = () => {
-  return <h1>Divya</h1>;
+  return <h1>Divya John</h1>;
 };

@@ -1,5 +1,5 @@
 export const Jerin = () => {
   return (
-    <h1>Jerin</h1>
+    <h1>Jerin Wilson</h1>
   )
 }

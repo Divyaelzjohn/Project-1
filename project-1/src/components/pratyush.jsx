@@ -1,5 +1,5 @@
 import React from "react";
 
 export const Pratyush = () => {
-  return <h1>Pratyush</h1>;
+  return <h1>Pratyush Unnithan</h1>;
 };

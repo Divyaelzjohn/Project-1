@@ -18,7 +18,7 @@ function App() {
       <Nandana/>
       <Athulya/>
       <Akshara/>
-      <Vidhya />
+      <Vidhya/> 
     </main> 
   );
 }
